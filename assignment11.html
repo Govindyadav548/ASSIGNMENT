@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Page</title>
+</head>
+<body>
+
+    <a href="#main-content">Skip to Main Content</a>
+    <br><br>
+
+    <nav aria-label="Main navigation">
+        <a href="#">Home</a>
+        <a href="#">Help</a>
+    </nav>
+
+    <main id="main-content">
+
+        <h1>Accessible Page</h1>
+
+        <img src="https://www.w3schools.com/html/img_girl.jpg"
+             alt="Welcome banner"
+             width="250">
+
+        <br><br>
+
+        <button type="button" aria-label="Close banner"
+            onclick="this.previousElementSibling.previousElementSibling.remove();">
+            X
+        </button>
+
+        <br><br>
+
+        <label for="search-box">Search:</label>
+        <input type="text" id="search-box" name="search">
+
+    </main>
+
+</body>
+</html>
